@@ -1,0 +1,26 @@
+[tool.pytest.ini_options]
+# Automatically run coverage on pytest execution
+addopts = "--cov=Module4_UnitTesting --cov-report=term-missing --cov-report=html --cov-branch"
+testpaths = ["Module4_UnitTesting"]
+
+[tool.coverage.run]
+# Measure branch coverage in addition to statement coverage
+branch = true
+source = ["Module4_UnitTesting"]
+omit = [
+    "*/__init__.py",
+    "*/test_*"
+]
+
+[tool.coverage.report]
+# Show the lines that were not executed
+show_missing = true
+# Fail the execution if the total coverage drops below this threshold
+fail_under = 90
+# Exclude specific code structures from coverage measurements
+exclude_lines = [
+    "pragma: no cover",
+    "if __name__ == .__main__.:",
+    "raise NotImplementedError",
+    "pass"
+]
