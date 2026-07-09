@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aether Analytics Dashboard</title>
+    <!-- Modern Premium Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Main Container implementing Dashboard Grid Layout -->
+    <div class="dashboard-container">
+        
+        <!-- HEADER: Global navigation, search and profile -->
+        <header class="app-header">
+            <div class="header-brand">
+                <span class="logo-icon"></span>
+                <h1>Aether<span>Portal</span></h1>
+            </div>
+            
+            <div class="header-search">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                <input type="text" placeholder="Search analytics, users, logs..." aria-label="Search dashboard">
+            </div>
+            
+            <div class="header-actions">
+                <button class="icon-button" aria-label="Notifications" title="Notifications">
+                    <span class="badge"></span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+                </button>
+                <div class="user-profile">
+                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=100&q=80" alt="Sathya N" class="avatar">
+                    <div class="user-info">
+                        <span class="user-name">Sathya N</span>
+                        <span class="user-role">Administrator</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- ASIDE: Navigation Sidebar -->
+        <aside class="app-sidebar">
+            <nav class="sidebar-nav">
+                <ul class="nav-list">
+                    <li>
+                        <a href="#" class="nav-item active" aria-current="page">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+                            <span>Dashboard</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="nav-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                            <span>Users</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="nav-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+                            <span>Metrics</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="nav-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"></path><path d="M12 16v-4"></path><path d="M12 8h.01"></path></svg>
+                            <span>Logs</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="nav-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+                            <span>Settings</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+            <div class="sidebar-footer">
+                <div class="status-indicator">
+                    <span class="dot-online"></span>
+                    <span>API v1.0.0 Online</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- MAIN: Core Dashboard Workspace -->
+        <main class="app-main">
+            
+            <!-- Dashboard Welcome & Quick Action Header -->
+            <div class="main-header">
+                <div>
+                    <h2>Workspace Overview</h2>
+                    <p class="subtitle">Real-time telemetry and API operational metrics.</p>
+                </div>
+                <button class="primary-button">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                    <span>Add New Metric</span>
+                </button>
+            </div>
+
+            <!-- SECTION 1: Key Performance Indicators (KPI Grid) -->
+            <section class="kpi-grid" aria-label="Key Performance Indicators">
+                
+                <div class="kpi-card" tabindex="0">
+                    <div class="kpi-icon blue-glow">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle></svg>
+                    </div>
+                    <div class="kpi-data">
+                        <h3>Total Registered Users</h3>
+                        <div class="kpi-value">1,482</div>
+                        <span class="trend trend-up">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                            12.4% vs last week
+                        </span>
+                    </div>
+                </div>
+
+                <div class="kpi-card" tabindex="0">
+                    <div class="kpi-icon purple-glow">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                    </div>
+                    <div class="kpi-data">
+                        <h3>Active DB Sessions</h3>
+                        <div class="kpi-value">34</div>
+                        <span class="trend trend-up">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                            8.2% vs last hour
+                        </span>
+                    </div>
+                </div>
+
+                <div class="kpi-card" tabindex="0">
+                    <div class="kpi-icon green-glow">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                    </div>
+                    <div class="kpi-data">
+                        <h3>API Success Rate</h3>
+                        <div class="kpi-value">99.87%</div>
+                        <span class="trend trend-neutral">
+                            Stable performance
+                        </span>
+                    </div>
+                </div>
+
+                <div class="kpi-card" tabindex="0">
+                    <div class="kpi-icon red-glow">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="7.86 2 16.14 2 22 7.86 22 16.14 16.14 22 7.86 22 2 16.14 2 7.86 7.86 2"></polygon><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+                    </div>
+                    <div class="kpi-data">
+                        <h3>Error Logs (24h)</h3>
+                        <div class="kpi-value">3</div>
+                        <span class="trend trend-down">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="7" x2="17" y2="17"></line><polyline points="17 7 17 17 7 17"></polyline></svg>
+                            -42% decrease
+                        </span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Grid Layout for Advanced Widgets and Data Tables -->
+            <div class="workspace-grid">
+                
+                <!-- SECTION 2: Recent Users / Database Records -->
+                <section class="widget-card user-table-widget" aria-label="Recent Database Updates">
+                    <div class="widget-header">
+                        <h3>Recent User Operations</h3>
+                        <a href="#" class="text-link">View All</a>
+                    </div>
+                    <div class="table-container">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>User</th>
+                                    <th>Email</th>
+                                    <th>Role</th>
+                                    <th>Status</th>
+                                    <th>Activity</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>
+                                        <div class="table-user">
+                                            <span class="avatar-placeholder bg-blue">S</span>
+                                            <span>sathya_n</span>
+                                        </div>
+                                    </td>
+                                    <td>sathya@example.com</td>
+                                    <td><span class="badge-role admin">Admin</span></td>
+                                    <td><span class="status-pill active">Active</span></td>
+                                    <td>Registered 2h ago</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="table-user">
+                                            <span class="avatar-placeholder bg-purple">A</span>
+                                            <span>alice_smith</span>
+                                        </div>
+                                    </td>
+                                    <td>alice@example.com</td>
+                                    <td><span class="badge-role user">User</span></td>
+                                    <td><span class="status-pill active">Active</span></td>
+                                    <td>Logged in 15m ago</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="table-user">
+                                            <span class="avatar-placeholder bg-pink">B</span>
+                                            <span>bob_jones</span>
+                                        </div>
+                                    </td>
+                                    <td>bob@example.com</td>
+                                    <td><span class="badge-role user">User</span></td>
+                                    <td><span class="status-pill suspended">Suspended</span></td>
+                                    <td>Modified 1d ago</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <!-- SECTION 3: Operations Control and Quick Actions -->
+                <section class="widget-card operations-widget" aria-label="Database Actions">
+                    <div class="widget-header">
+                        <h3>System Controls</h3>
+                    </div>
+                    <div class="actions-list">
+                        <div class="action-card">
+                            <div class="action-info">
+                                <h4>Database Migration</h4>
+                                <p>Apply pending Alembic migration scripts</p>
+                            </div>
+                            <button class="secondary-button size-small">Upgrade</button>
+                        </div>
+                        <div class="action-card">
+                            <div class="action-info">
+                                <h4>Flush Redis Cache</h4>
+                                <p>Clear ephemeral endpoint query cache</p>
+                            </div>
+                            <button class="secondary-button size-small danger">Flush</button>
+                        </div>
+                        <div class="action-card">
+                            <div class="action-info">
+                                <h4>API Token Rotate</h4>
+                                <p>Regenerate authentication JWT signing secret</p>
+                            </div>
+                            <button class="secondary-button size-small">Rotate</button>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+        </main>
+
+        <!-- FOOTER: Standard metadata and status -->
+        <footer class="app-footer">
+            <div class="footer-links">
+                <a href="#">API Docs</a>
+                <a href="#">Security Policy</a>
+                <a href="#">Support</a>
+            </div>
+            <div class="footer-copy">
+                &copy; 2026 Aether Technologies Inc. All rights reserved.
+            </div>
+        </footer>
+
+    </div>
+
+</body>
+</html>
